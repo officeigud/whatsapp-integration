@@ -1,0 +1,13 @@
+# WhatsApp login keys, messages and media - never commit
+data/
+*.db
+*.db-*
+*.log
+.env
+.env.*
+!.env.example
+
+# Build output and installed packages
+*.exe
+node_modules/
+__pycache__/
